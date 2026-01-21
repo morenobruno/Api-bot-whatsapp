@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+requests
+osmnx
+networkx
+matplotlib
+pillow
+scikit-learn
